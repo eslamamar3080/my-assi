@@ -96,7 +96,7 @@ body.onl #go,body.onl #parkb{display:none}
 </style>
 </head>
 <body>
-<div id="spl"><h1>ISLAM</h1></div>
+<div id="spl"><h1>ESLAM AMAR</h1></div>
 <div id="entry" style="display:none"><div class="ebox"><button class="go2" id="eSolo">🚛 لعب منفرد</button><button class="go2 on2" id="eOn">🌐 لعب أونلاين</button></div></div>
 <div id="hud"><div><canvas id="mm" width="72" height="72"></canvas><div id="d">0 م</div></div><canvas id="gc" width="360" height="180"></canvas><div class="hr"><div id="mny">💰 60</div><div id="enb"><i></i></div><div id="bs">الأفضل: 0 م</div><div id="dmg">🔧 سليمة</div></div></div>
 <div id="trip" style="display:none"><header><div><b>🚛 تريلة الصحراء</b><small>إسلام شريف · نقل ومساعدات من مصر لكل مكان</small></div><div style="display:flex;gap:8px;align-items:center"><button class="sm" id="tripBack">↩ رجوع</button><div id="wallet"></div></div></header>
